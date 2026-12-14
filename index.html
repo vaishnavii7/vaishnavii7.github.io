@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaishnavi Sharma</title>
+<meta name="description" content="Things Vaishnavi is curious about, has worked on, and wants to explore.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<!-- ============ NAV ============
+     Single-page site: the links jump to the sections further down. -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-name" href="#top">Vaishnavi Sharma <span class="pronouns">(she/her)</span></a>
+    <div class="nav-links">
+      <a href="#interests">Interests</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#conferences">Conferences</a>
+      <a href="#certifications">Certifications</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ INTRO ============ -->
+<main>
+<section class="wrap intro-section">
+  <div class="intro">
+    <div class="intro-text">
+      <h1>Hi!</h1>
+      <p>I'm Vaishnavi. I'm a researcher working mostly with machine learning, data, and questions that don't have particularly neat answers. 
+        I'm happiest with open-ended questions, where understanding the context matters as much as finding the right method.
+        I'm drawn to problems where technology can do more than make a prediction — where it can help us understand something better or make a meaningful difference in people's lives. 
+        In particular, I'm interested in making AI more useful, human-centered, and equitable.</p>
+    </div>
+
+    <div class="intro-side">
+      <!-- Save your portrait as images/me.jpg — 4:5 crop looks best -->
+      <aside class="intro-photo protected-photo" role="img" aria-label="Vaishnavi Sharma"></aside>
+      <div class="contact">
+        <a href="mailto:vrsharma2003@gmail.com">Email</a>
+         <a href="https://x.com/vaishnaviiii03" target="_blank" rel="noopener">X</a>
+        <a href="https://github.com/vaishnavii7" target="_blank" rel="noopener">GitHub</a>
+       <a href="https://www.linkedin.com/in/vaishnavi-sharma20/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="intro-more">
+    <p>My research experiences have taken me across different domains, from studying lunar crater morphology using satellite data to exploring how visual and demographic characteristics 
+      shape corporate social media engagement. I've also explored the use of machine learning and NLP to study DEI-related communication in corporate settings. Moving between these fields has taught me 
+      to approach unfamiliar problems with curiosity, understand the domain before jumping into the methods, and find ways to bring together different kinds of data and analytical approaches. 
+      It's also made me increasingly interested in domain-specific applications of AI, particularly in areas where the consequences of getting things wrong or overlooking certain groups of people really matter. 
+      I'd like to keep exploring how machine learning and other analytical methods can help address such challenges in other domains, with healthcare and women's health being areas I'm particularly drawn to.</p>
+    
+    <p>I like learning things I don't know yet, wander across disciplines when a question requires it, and figuring out how technical ideas can become 
+      genuinely useful outside of a model or a paper. Outside work, I like <a href="pictures.html">taking photographs</a>, exploring new places, and following whatever 
+      happens to make me curious that week! </p>
+    <p>I'm currently on a little travel break, making time for new places, experiences, and perhaps, a few more photographs along the way! </p>
+  </div>
+</section>
+
+<!-- ============ INTERESTS ============
+     Label hangs in the left margin on wide screens; the paragraph keeps
+     the same left edge as the intro paragraphs above. -->
+<section class="wrap row-section" id="interests">
+  <h2 class="row-label">Interests</h2>
+  <div class="row-body">
+    <p>One area I'm particularly interested in exploring is women's health, especially conditions and aspects of health that have historically 
+      received less research attention. I'm curious about everything from menstrual health and cycle-related changes to PCOS, endometriosis, 
+      and menopause, as well as its connections between hormonal health, mental health, brain health, and musculoskeletal health.</p>
+    <p>I'd love to explore how machine learning can contribute to better understanding, earlier detection, prevention, and more personalized 
+      approaches to care in these areas. I'm particularly interested in possibilities around EHRs, precision medicine, digital twins, and 
+      even drug discovery. We are seeing exciting developments in AI and healthcare, but I feel there is still so much to understand and improve, 
+      particularly in areas like women's health. I'd really like to be part of the research that helps move things forward. Methodologically, 
+      I'm interested in working with machine learning, computer vision, statistical modelling, and bringing together different types of data 
+      to uncover patterns that might otherwise go unnoticed.</p>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="wrap row-section" id="experience">
+  <h2 class="row-label">Experience</h2>
+  <div class="row-body">
+
+    <div class="entry">
+      <div class="when">Jul, 2025 — Aug, 2026<br><span class="small">Ahmedabad, India</span></div>
+      <div>
+        <h3>Research Associate · IIM Ahmedabad</h3>
+
+        <h4>Decoding Corporate Social Media Engagement using Explainable AI</h4>
+        <p>I worked on analysing a large-scale, multi-year dataset of corporate social-media posts to understand the visual factors associated with audience engagement. 
+          Our question was: What drives the engagement of a corporate social-media post? Do the people shown in a post, and the way they are presented, 
+          have anything to do with how much engagement it gets?</p>
+        <p>To find out, I extracted demographic and aesthetic attributes from each image using vision transformers and neural networks. 
+          I then compared different machine learning models and used Explainable AI methods like SHAP, permutation importance, gain-based importance and ALE plots to 
+          understand what features they relied on. Parts of the work ran on HPC infrastructure.
+          The part I learned the most from was checking those explanations. I combined the model explanations with hypothesis testing
+          to investigate the demographic patterns. I tested them with regression analyses on held-out data, 
+          using fixed effects and lagged engagement controls to see whether the demographic patterns held after accounting for 
+          confounding factors. An early pattern looked convincing. On closer inspection it depended on context, showing up in one setting 
+          and disappearing in another. </p>
+        <p><span class="small"><b> A manuscript is in preparation.</b></span></p>
+
+        <div class="tags">
+          <span class="tag">Data Collection</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Neural Networks</span>
+          <span class="tag">Data Analysis</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Explainable AI</span>
+          <span class="tag">Statistical Analysis</span>
+          <span class="tag">PyTorch</span>
+          <span class="tag">Multimodal Learning</span>
+        </div>
+
+        <h4>DEI Classification in Corporate Social Media Communication  <b>·</b>  Associated with the Brij Disa Centre for Data Science and AI</h4>
+        <p>I also worked on developing an ML-based framework to identify and analyse diversity, equity and inclusion (DEI)-related communication in corporate social media posts. 
+          The dataset contained around 1.1 million company tweets from 2020 to 2025, which first had to be merged, de-duplicated, filtered for English and cleaned. 
+          I designed and evaluated multiple text-classification approaches to identify DEI-related tweets, including lexicon-based matching, zero-shot classification with pretrained language models (RoBERTa and DeBERTa), 
+          and sentence-embedding similarity methods(BGE and DistilBERT), with manual validation against sampled tweets to access classification quality.
+          I further aggregated the extracted results into a firm-by-quarter panel, matched each account to its stock ticker through a staged 
+          fuzzy-matching process, and merged everything with Compustat financial data for downstream statistical analysis.</p>
+
+        <div class="tags">
+          <span class="tag">Data Collection</span>
+          <span class="tag">Data Cleaning</span>
+          <span class="tag">Text Classification</span>
+          <span class="tag">Data Analysis</span>
+          <span class="tag">Language Models</span>
+          <span class="tag">NLP</span>
+          <span class="tag">Sentence Embeddings</span>
+          <span class="tag">PyTorch</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Apr, 2025 — Jun, 2025<br><span class="small">USA (Remote)</span></div>
+      <div>
+        <h3>Research Assistant · Strative</h3>
+        <p>I built a synthetic data generation pipeline for the insurance domain that produced around 25,000 curated text samples for fine-tuning 
+          a retrieval-augmented language model. Producing that much data was only half the job. I also designed the curation workflow 
+          and checked sample quality by hand, so that the data was worth training on. Along the way, I documented how the models behaved, 
+          where they fell short and what integration would involve, for both research and product development.</p>
+        <div class="tags">
+          <span class="tag">LLMs</span>
+          <span class="tag">RAG</span>
+          <span class="tag">Synthetic Data Generation</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Sept, 2023 — May, 2024<br><span class="small">Ahmedabad, India</span></div>
+      <div>
+        <h3>Junior Research Fellow · Gujarat University</h3>
+        <h4>ISRO-funded Project</h4>
+        <p>I worked with roughly 400–500 lunar digital elevation models (DEMs) from Chandrayaan-2. Before any analysis could start, 
+          the data had to be acquired, preprocessed and aligned with existing crater catalogs in QGIS so that every crater sat where 
+          it should.</p>
+        <p>The research question underneath was to understand how to differentiate a lunar crater based on its origin, through its morphology. 
+          I worked through the literature to understand which features separate one kind of crater from another, and where existing classification approaches fall short. 
+          After investigating the morphological characteristics, I then developed a Python tool that computes the quantitative measures 
+          of shape, depth and density, directly from a crater’s DEM, so the same features could be produced across the whole set.</p>
+        <p>From there, I designed and proposed two machine-learning pipelines for classifying craters by origin, and presented the work 
+          at ICPEH’24 and NSSS’24 to interdisciplinary scientific audiences.</p>
+        <div class="tags">
+          <span class="tag">Data Collection</span>
+          <span class="tag">Remote Sensing</span>
+          <span class="tag">Data Analysis</span>
+          <span class="tag">Neural Networks</span>
+          <span class="tag">Image Segmentation</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">TensorFlow</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ ADDITIONAL EXPERIENCE ============ -->
+<section class="wrap row-section" id="additional-experience">
+  <h2 class="row-label">Teaching Experience</h2>
+  <div class="row-body">
+     <div class="entry">
+      <div class="when">Oct, 2024 — Dec, 2024<br><span class="small">Ahmedabad, India</span></div>
+      <div>
+        <h3>Course Developer · Independent Project</h3>
+        <p>I collaborated with an industry professional to design a beginner-friendly NLP course that starts with traditional 
+          linguistic techniques and works up to modern deep learning. The important part here was ordering the material so someone new
+          could see how the ideas developed, rather than encountering them as disconnected techniques.</p>
+        <div class="tags">
+          <span class="tag">NLP</span>
+          <span class="tag">Deep Learning</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Aug, 2023 — Jul, 2024<br><span class="small">Ahmedabad, India</span></div>
+      <div>
+        <h3>Teaching Assistant · Gujarat University</h3>
+        <p>I gave lectures in AI and Python programming and supervised lab sessions in machine learning and deep learning. 
+          I also mentored master’s students across 10 project groups and 7 thesis groups over two semesters, helping them shape 
+          their projects and work through the technical problems that came up.</p>
+        <div class="tags">
+          <span class="tag">AI</span>
+          <span class="tag">Python</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Deep Learning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ EDUCATION ============ -->
+<section class="wrap row-section" id="education">
+  <h2 class="row-label">Education</h2>
+  <div class="edu-grid">
+    <div class="card">
+      <div class="meta">2021 — 2023</div>
+      <h3>M.Sc. Artificial Intelligence and Machine Learning</h3>
+      <p class="small muted">Gujarat University</p>
+      <p class="small">CGPA 8.19 / 10</p>
+      <p class="small"><em>Thesis (in collaboration with ISRO):</em> Lunar Crater Detection using Deep Learning</p>
+      <p class="small"><em>Coursework:</em> Linear Algebra, Python, C++, Numerical Optimization, Machine Learning, Computer Vision, 
+      Statistics, Deep Learning, NLP, Reinforcement Learning</p>
+      <p class="small"><em>Academic projects on:</em> <a href="https://github.com/vaishnavii7" target="_blank" rel="noopener">github.com/vaishnavii7</a></p>
+    </div>
+    <div class="card">
+      <div class="meta">2018 — 2021</div>
+      <h3>B.Sc. Mathematics</h3>
+      <p class="small muted">St. Xavier's College, Ahmedabad</p>
+      <p class="small">CGPA 8.16 / 10</p>
+      <p class="small"><em>Coursework:</em> Algebra, Co-ordinate Geometry, C Programming, Mathematical Statistics, Calculus, Differential Equations,
+      Probability Distribution Theory, Graph Theory, Number Theory, Fourier Series</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONFERENCES ============ -->
+<section class="wrap row-section" id="conferences">
+  <h2 class="row-label">Conferences presented at</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="meta">2026</div>
+      <h3>AI on the Stepwell</h3>
+      <h5>Ahmedabad University</h5>
+      <p class="small">Topic: Effects of Demographic Visual Cues in Corporate Social Media Communication using Explainable AI</p>
+    </div>
+    <div class="card">
+      <div class="meta">2024</div>
+      <h3>National Space Science Symposium (NSSS)</h3>
+      <h5>Goa University</h5>
+      <p class="small">Topic: Automatic Crater Classification using Machine Learning</p>
+    </div>
+    <div class="card">
+      <div class="meta">2024</div>
+      <h3>International Conference on Planets, Exoplanets and Habitability (ICPEH)</h3>
+      <h5>Physical Research Laboratory (PRL) </h5>
+      <p class="small">Topic: Automatic Crater Detection and Classification on Lunar Surface using Neural Networks</p>
+    </div>
+    <div class="card">
+      <div class="meta">2022</div>
+      <h3>International Conference on Defense Research, Innovation and Technology (ICDRIT)</h3>
+      <h5>Gujarat University</h5>
+      <p class="small">Topic: Detection of Malicious Code using Machine Learning Techniques on Portable Executables</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="wrap row-section" id="certifications">
+  <h2 class="row-label">Certifications</h2>
+  <div class="cert-grid">
+
+    <article class="card cert-card">
+      <div class="meta">LinkedIn · Nov 2026</div>
+      <h3>Deep Learning Fundamentals for Healthcare</h3>
+      <p class="small"><a href="https://www.linkedin.com/learning/certificates/bf8ab735689e8c466402d35becc9686dcc8f30712ed8335ec0e54f1db58acf5e?trk=share_certificate" target="_blank" rel="noopener">View credential</a></p>
+    </article>
+
+    <article class="card cert-card">
+      <div class="meta">LinkedIn · Oct 2026</div>
+      <h3>The Data Science of Healthcare, Medicine, and Public Health</h3>
+      <p class="small"><a href="https://www.linkedin.com/learning/certificates/bcb54a743d561a12fa42971e44ca48d8d57ff599284cd82af694ee5bc81f75d1?trk=share_certificate" target="_blank" rel="noopener">View credential</a></p>
+    </article>
+
+    <article class="card cert-card">
+        <div class="meta">LinkedIn · Oct 2026</div>
+        <h3>Machine Learning Fundamentals for Healthcare</h3>
+        <p class="small"><a href="https://www.linkedin.com/learning/certificates/5025cacdedb7d464b76444d50223e20d0e59a2a5049b7d80f8aad26958b43ffe?trk=share_certificate" target="_blank" rel="noopener">View credential</a></p>
+    </article>
+
+    <article class="card cert-card">
+      <div class="meta">Coursera · May 2025</div>
+      <h3>Fundamental Neuroscience for Neuroimaging</h3>
+      <p class="small"><a href="https://coursera.org/share/ee03eca2fde8b12d1db64a62548c5320" target="_blank" rel="noopener">View credential</a></p>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <span>&copy; 2026 Vaishnavi Sharma. All rights reserved.</span>
+  <span>Built with plain HTML, CSS &amp; JavaScript.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

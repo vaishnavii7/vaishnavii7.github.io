@@ -1,0 +1,365 @@
+/* ============================================================
+   Vaishnavi Sharma — personal site
+   Type: Georgia — on Windows, Mac and iOS by default, so what you see
+   while editing is what almost every visitor sees.
+   Palette follows m-gaster.github.io: white ground, black text,
+   indigo accents.
+   ============================================================ */
+
+:root {
+  --bg:        #ffffff;   /* white, like Mikhael's */
+  --bg-soft:   #f6f6f8;   /* cards, hovers */
+  --ink:       #000000;   /* main text */
+  --muted:     #5a5a5a;   /* secondary text, in-line links */
+  --line:      #e6e6e6;   /* hairlines */
+  --accent:    #3D348B;   /* deep indigo */
+  --accent-2:  #7678ED;   /* periwinkle */
+  --accent-soft: #ececfa;
+
+  /* Georgia everywhere. Headings use the same family at 600 weight —
+     that's the "semibold" look, without depending on a font visitors lack. */
+  --font:    Georgia, 'Noto Serif', 'Times New Roman', Times, serif;
+  --display: Georgia, 'Noto Serif', 'Times New Roman', Times, serif;
+  --serif:   var(--font);
+
+  --wrap: 1000px;
+  --wrap-wide: 1180px;
+  --radius: 20px;         /* Mikhael's rounded corners */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.08rem;
+  font-weight: 400;
+  /* 1.08 x 1.9 = 2.05rem of leading. The .lede below uses 1.24 x 1.65,
+     which is the same 2.05rem — so both paragraphs breathe identically
+     despite the size difference. Change one, change the other. */
+  line-height: 1.9;
+  letter-spacing: .01em;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* in-line links inside body copy — Mikhael's grey-underline treatment */
+main p a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: #aaa;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  transition: all .3s ease;
+}
+main p a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+
+/* ---------- layout ---------- */
+
+.wrap      { max-width: var(--wrap);      margin: 0 auto; padding: 0 5%; }
+.wrap-wide { max-width: var(--wrap-wide); margin: 0 auto; padding: 0 5%; }
+
+/* ---------- navigation ---------- */
+
+.nav { background: var(--bg); border-bottom: 1px solid var(--line); }
+.nav-inner {
+  max-width: var(--wrap-wide); margin: 0 auto; padding: 20px 5%;
+  display: flex; align-items: baseline; gap: 30px; flex-wrap: wrap;
+}
+.nav-name {
+  font-family: var(--display); font-size: 1.5rem; font-weight: 600; color: var(--ink);
+  margin-right: auto; white-space: nowrap; letter-spacing: -.01em;
+}
+.nav-name:hover { text-decoration: none; color: var(--accent); }
+.nav-name .pronouns {
+  font-size: .9rem; font-weight: 400; color: var(--muted);
+  margin-left: .35em; letter-spacing: 0;
+}
+.nav-links { display: flex; gap: 26px; flex-wrap: wrap; }
+.nav-links a {
+  color: var(--muted); font-size: 1rem; font-weight: 400;
+  padding-bottom: 3px; border-bottom: 2px solid transparent;
+  transition: all .25s ease;
+}
+.nav-links a:hover { color: var(--ink); text-decoration: none; border-bottom-color: var(--accent-2); }
+.nav-links a.active { color: var(--ink); font-weight: 500; border-bottom-color: var(--accent); }
+
+/* ---------- typography ---------- */
+
+h1 { font-family: var(--display); font-size: 2.9rem;  font-weight: 600; line-height: 1.12; margin: 0 0 .3em; }
+h2 { font-family: var(--display); font-size: 1.9rem;  font-weight: 600; line-height: 1.25; margin: 0 0 .6em; }
+h3 { font-family: var(--display); font-size: 1.28rem; font-weight: 600; line-height: 1.35; margin: 0 0 .3em; }
+
+/* sub-headings used inside entries and cards (ISRO-funded Project, university names) */
+h4 { font-family: var(--font); font-size: 1.02rem; font-weight: 400; font-style: italic;
+     color: var(--muted); margin: 0 0 .7em; }
+h5 { font-family: var(--font); font-size: .98rem;  font-weight: 400;
+     color: var(--muted); margin: 0 0 .7em; }
+
+p { margin: 0 0 1.25em; }
+
+.lede { font-size: 1.24rem; font-weight: 400; line-height: 1.65; color: var(--muted); margin-bottom: 1.8em; }
+
+/* Page titles on the sub-pages repeat the nav, so they're hidden visually
+   but kept in the markup for screen readers and search engines. */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+/* first real element on a sub-page shouldn't sit too high */
+main.page > .sr-only + * { margin-top: 0; }
+.muted { color: var(--muted); }
+.small { font-size: 1rem; }
+.time-text { font-size: 1.05rem; font-weight: 400; color: var(--ink); }
+
+.page { padding: 5% 0 7%; }
+
+/* Section rhythm: every h2 on a sub-page sits on a dividing line with the
+   SAME amount of air above and below it, whatever came before — an entry,
+   a card grid, or a two-column layout. Change 56px to retune the whole page. */
+.page > h2 {
+  margin-top: 56px;
+  padding-top: 56px;
+  margin-bottom: 1.1em;
+  border-top: 1px solid var(--line);
+}
+/* the first section needs no line above it */
+.page > h1 + h2,
+.page > .sr-only + h2,
+.page > .lede + h2 { border-top: 0; margin-top: 0; padding-top: 0; }
+hr.rule { border: 0; border-top: 1px solid var(--line); margin: 60px 0; }
+
+/* ---------- intro block (home) ---------- */
+
+.intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 56px;
+  align-items: start; padding: 6% 0 0;
+}
+.intro-text { min-width: 0; }
+.intro-text h1 { margin-left: -10px; }
+.intro-side { display: flex; align-items: flex-start; gap: 28px; }
+@media (min-width: 721px) {
+  .intro-side { margin-top: 4.12rem; }
+}
+.intro-photo {
+  width: 230px; flex: none; aspect-ratio: 4/5;
+  border-radius: var(--radius);
+  background: var(--bg-soft) url("images/me.jpg") center / cover no-repeat;
+}
+img, .protected-photo {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+.contact { margin-top: 8px; display: flex; flex-direction: column; gap: 9px; font-size: 1.05rem; }
+.contact a { color: var(--muted); }
+.contact a:hover { color: var(--accent); }
+.intro-more { padding: 0 0 56px; }
+.intro-text p,
+.intro-more p,
+.row-body > p,
+.row-body .entry p {
+  text-align: justify;
+}
+
+/* ---------- cards ---------- */
+
+.cards { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.card {
+  border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 26px 28px; background: var(--bg);
+  transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+.card:hover {
+  border-color: var(--accent-2); transform: translateY(-3px);
+  box-shadow: 0 8px 26px rgba(61, 52, 139, .09);
+}
+.card p:last-child { margin-bottom: 0; }
+.card .meta { font-size: .95rem; font-weight: 400; color: var(--muted); margin-bottom: 10px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.tag {
+  font-size: .88rem; font-weight: 400; padding: 4px 13px;
+  border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+}
+
+/* ---------- experience entries ---------- */
+
+.entry { display: grid; grid-template-columns: 190px 1fr; gap: 32px; padding: 30px 0; }
+.entry:first-of-type { padding-top: 0; }
+.entry:last-of-type { padding-bottom: 0; }
+.entry .when { font-size: 1.02rem; color: var(--muted); padding-top: 6px; }
+.entry p:last-child { margin-bottom: 0; }
+.entry .tags { margin-top: 16px; }
+.entry + .entry { border-top: 1px solid var(--line); }
+
+/* inside the one-page Experience section: slightly narrower date column,
+   sub-project headings (h4) get a little air above them */
+.row-body .entry { grid-template-columns: minmax(0, 1fr) 175px; gap: 28px; padding: 32px 0; }
+.row-body .entry .when { order: 2; font-size: .95rem; text-align: right; }
+.row-body .entry > div:not(.when) { order: 1; }
+.row-body .entry:first-of-type { padding-top: 0; }
+.row-body .entry:last-of-type { padding-bottom: 0; }
+.row-body .entry h3 + h4 { margin-top: .5em; }
+.row-body .entry p + h4 { margin-top: 1.6em; }
+.row-body .entry .tags + h4 { margin-top: 2.4em; }
+/* "Associated with ..." line sitting right under a sub-project h4 */
+.assoc { font-size: .95rem; color: var(--muted); margin: -.55em 0 .9em; }
+
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+/* ---------- curious-about ---------- */
+
+.curious-block { padding: 32px 0; border-top: 1px solid var(--line); }
+.curious-block:first-of-type { border-top: 0; padding-top: 0; }
+.curious-block h3 { font-size: 1.6rem; margin-bottom: 12px; }
+.chiplist { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip {
+  font-size: 1rem; font-weight: 400; padding: 7px 17px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+  transition: all .25s ease;
+}
+.chip:hover { border-color: var(--accent-2); color: var(--accent); }
+
+.checklist { list-style: none; padding: 0; margin: 0; }
+.checklist li { padding: 14px 0; border-bottom: 1px solid var(--line); display: flex; gap: 14px; align-items: baseline; }
+.checklist .mark { color: var(--accent); width: 20px; flex: none; }
+.checklist li.done span:last-child { color: var(--muted); text-decoration: line-through; }
+
+/* ---------- photo gallery ---------- */
+
+.gallery { columns: 3; column-gap: 20px; }
+.gallery figure { break-inside: avoid; margin: 0 0 20px; }
+.gallery-photo {
+  width: 100%; aspect-ratio: 4/5; border-radius: var(--radius);
+  background-color: var(--bg-soft); background-size: cover; background-position: center;
+}
+.gallery figcaption { font-size: .95rem; font-weight: 400; color: var(--muted); margin-top: 8px; }
+
+/* ---------- FAQ accordion ---------- */
+
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 24px 0;
+  font-size: 1.35rem; font-weight: 500;
+  display: flex; justify-content: space-between; gap: 24px; align-items: center;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.6rem; font-weight: 400; }
+.faq details[open] summary::after { content: "–"; }
+.faq details > *:not(summary) { padding-bottom: 18px; color: var(--muted); }
+
+/* ---------- one-page sections ----------
+   Every section after the intro sits on a hairline with the same air
+   above and below. Change 52px to retune the whole page. */
+
+.row-section,
+.block-section {
+  padding-top: 52px;
+  padding-bottom: 52px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 12px;   /* anchors land just above the hairline */
+}
+.block-section:last-of-type { padding-bottom: 20px; }
+
+/* Row sections (Interests, Experience): on wide screens the label hangs
+   in the left margin and the text keeps the intro paragraphs' left edge.
+   Below 1260px the label simply stacks above the text. */
+.row-section { position: relative; }
+.row-label {
+  font-size: 1.6rem; font-weight: 600; line-height: 1.25;
+  color: var(--ink); letter-spacing: .01em;
+  margin: 0 0 .8em;
+}
+.row-body > p:last-child { margin-bottom: 0; }
+
+@media (min-width: 1260px) {
+  .row-label {
+    /* left/top stay "auto", so the label starts exactly where the text
+       would start (the .wrap content edge, top of the row). The transform
+       then pulls it its own width + 28px to the left, so its right edge
+       ends 28px before the text. No % maths against the wrap padding. */
+    position: absolute;
+    width: max-content; max-width: 150px;
+    text-align: right;
+    margin: 0;
+    transform: translateX(calc(-100% - 28px));
+  }
+  /* Certifications is one long word, so let it take its natural width
+     instead of overflowing the 150px wrapping cap into the cards. */
+  #certifications .row-label { max-width: none; }
+}
+
+.block-section > h2 { font-size: 1.6rem; margin-bottom: 1.1em; }
+
+/* "Hi!" opener: small and handwritten rather than a big headline */
+h1.hi {
+  font-family: 'Segoe Script', 'Snell Roundhand', 'Apple Chancery', 'Brush Script MT', cursive;
+  font-size: 1.75rem; font-weight: 400; line-height: 1.3;
+  margin: 0 0 .5em -10px; letter-spacing: 0;
+}
+
+/* ---------- certifications ----------
+   Boxes sit in a row and wrap onto new rows by themselves. */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.cert-card { padding: 20px 22px; }
+.cert-card h3 { font-size: 1.05rem; line-height: 1.4; margin-bottom: .6em; }
+.cert-card .meta { font-size: .9rem; margin-bottom: 8px; }
+
+/* ---------- footer ---------- */
+
+.footer {
+  border-top: 1px solid var(--line); margin-top: 60px; padding: 40px 5% 70px;
+  max-width: var(--wrap); margin-left: auto; margin-right: auto;
+  font-size: 1rem; font-weight: 400; color: var(--muted);
+  display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+}
+.footer a { color: var(--muted); }
+.footer a:hover { color: var(--accent); }
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 900px) {
+  .gallery { columns: 2; }
+  .intro { gap: 36px; }
+  .intro-side { gap: 20px; }
+  .intro-photo { width: 185px; }
+}
+@media (max-width: 720px) {
+  body { font-size: 1.05rem; }
+  h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.6rem; }
+  .nav-inner { gap: 14px; padding: 16px 5%; }
+  .nav-name { margin-right: 0; width: 100%; font-size: 1.35rem; }
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: .95rem; }
+  .intro { grid-template-columns: 1fr; gap: 34px; }
+  .intro-photo { max-width: 260px; }
+  .entry { grid-template-columns: 1fr; gap: 8px; }
+  .row-body .entry { grid-template-columns: 1fr; gap: 8px; }
+  .row-body .entry .when,
+  .row-body .entry > div:not(.when) { order: 0; text-align: left; }
+  .edu-grid { grid-template-columns: 1fr; }
+  .row-section, .block-section { padding-top: 40px; padding-bottom: 40px; }
+  .block-section > h2 { font-size: 1.45rem; }
+  .cert-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; }
+}
+@media (max-width: 560px) {
+  .gallery { columns: 1; }
+}
+@media (max-width: 380px) {
+  .cert-grid { grid-template-columns: 1fr; }
+}
